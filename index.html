@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="es-AR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>¿Por dónde conviene empezar?</title>
+<meta name="description" content="Unas pocas preguntas para encontrar qué resolver primero y llevarte un primer paso concreto.">
+<meta property="og:title" content="¿Por dónde conviene empezar?"><meta property="og:description" content="Unas pocas preguntas para encontrar qué resolver primero y llevarte un primer paso concreto."><meta property="og:type" content="website"><meta property="og:url" content="https://por-donde-empezar.github.io/">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&family=Pacifico&display=swap" rel="stylesheet">
+<style>body{margin:0}[hidden]{display:none!important}
+:root{color-scheme:light;--ink:#12313a;--teal:#0f5563;--sun:#ffc83d;--coral:#e4512b;--sky:#c9ebf2}
+*{box-sizing:border-box;min-width:0}
+html,body{min-height:100%}
+body{background:var(--sky);color:var(--ink);font:17px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip;display:flex;flex-direction:column}
+main,footer{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.firma{font:30px/1.4 Pacifico,cursive;color:var(--teal);margin:0}
+.quien{border-top:1px solid #d5e6ea;margin-top:28px;padding-top:20px}
+footer summary{cursor:pointer;padding:8px 0}footer details{max-width:820px;margin:auto}
+main{flex:1;padding-block:26px 0}
+.in{max-width:820px;margin:auto}
+h1{font-size:clamp(32px,6vw,50px);line-height:1.05;margin:.2em 0 .35em;font-weight:800;text-wrap:balance}
+h2{font-size:clamp(25px,4.4vw,36px);line-height:1.15;margin:.3em 0 .7em;font-weight:800;text-wrap:balance}
+h2:focus,h1:focus{outline:0}
+p{margin:0 0 1em;max-width:62ch}
+button,.wa{font:600 17px/1.25 Figtree,system-ui,sans-serif;color:var(--ink);cursor:pointer;border:0;min-height:48px}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.cartel{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:12px 0;padding:22px 0 70px}
+.cartel::before{content:"";position:absolute;left:50%;top:0;bottom:-40px;width:22px;margin-left:-11px;background:linear-gradient(90deg,#a8693c 60%,#7d4a28 60%);border-radius:6px 6px 0 0}
+.cartel button{position:relative;min-height:62px;background:var(--teal);color:#fff;padding:10px 14px 10px 32px;text-align:right;clip-path:polygon(22px 0,100% 0,100% 100%,22px 100%,0 50%)}
+.cartel button:nth-child(even){background:var(--sun);color:var(--ink);text-align:left;padding:10px 32px 10px 14px;clip-path:polygon(0 0,calc(100% - 22px) 0,100% 50%,calc(100% - 22px) 100%,0 100%);margin-top:14px;margin-bottom:-14px}
+.cartel button:hover{filter:brightness(1.12)}
+.cartel button:focus-visible{outline:0;text-decoration:underline;text-decoration-thickness:3px}
+.grupo{position:relative;padding:22px 0 90px;display:grid;gap:16px}
+.grupo::before{content:"";position:absolute;left:50%;top:0;bottom:-40px;width:22px;margin-left:-11px;background:linear-gradient(90deg,#a8693c 60%,#7d4a28 60%);border-radius:6px 6px 0 0}
+.grupo button{position:relative;display:block;width:100%;background:#c93f1b;color:#fff;font-size:21px;padding:15px 40px;clip-path:polygon(22px 0,calc(100% - 22px) 0,100% 50%,calc(100% - 22px) 100%,22px 100%,0 50%)}
+.grupo button:nth-child(2){background:var(--teal)}.grupo button:nth-child(3){background:var(--sun);color:var(--ink)}
+.grupo button:hover{filter:brightness(1.12)}.grupo button:focus-visible{outline:0;text-decoration:underline}
+.grupo small{display:block;font-size:15px;font-weight:400;margin-top:3px}
+.hoja{background:#fff;border-radius:18px;padding:clamp(20px,4vw,40px);margin-block:10px 60px}
+.barra{height:8px;background:#dcecef;border-radius:9px;overflow:hidden;margin-bottom:18px}.barra i{display:block;height:100%;background:var(--coral)}
+.ops{display:grid;gap:10px}
+.ops button{text-align:left;background:#edf7f9;border:2px solid #a9cfd8;border-radius:12px;padding:14px 16px}
+.ops button:hover,.ops button[aria-pressed=true]{border-color:var(--teal);background:#d5edf2}
+.pie{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px;align-items:center}
+.pri,.wa{background:var(--coral);background:#c93f1b;color:#fff;border-radius:12px;padding:13px 22px;text-decoration:none;display:inline-block}
+.sec{background:none;text-decoration:underline;padding:10px 4px}
+label{display:block;font-weight:600;margin:0 0 6px}
+input,textarea{font:400 17px/1.4 Figtree,system-ui,sans-serif;width:100%;padding:12px 14px;border:2px solid #7fb0bb;border-radius:12px;background:#fff;color:var(--ink);margin-bottom:18px}
+.paso{background:var(--sun);border-radius:14px;padding:18px 20px;margin:0 0 26px}.paso p{margin:4px 0 0}
+.fila{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr) 6em;gap:12px;align-items:center;padding:9px 0;border-top:1px solid #d5e6ea}
+.fila span{height:12px;border-radius:9px;background:#dcecef;overflow:hidden}.fila i{display:block;height:100%;background:var(--teal)}
+.fila small{font-size:15px}
+@media(max-width:600px){.fila{grid-template-columns:minmax(0,1fr) 6em;gap:6px 12px}.fila b{grid-column:1/-1}}
+.nota{font-size:15px;margin:14px 0 0}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.5 Figtree,system-ui,sans-serif;background:#edf7f9;border-radius:12px;padding:14px}
+.sierra{display:block;width:100%;height:clamp(90px,15vw,190px);margin-top:-46px;position:relative;z-index:0;pointer-events:none}
+.in{position:relative;z-index:1}
+footer{background:#1f6b4a;color:#fff;padding-block:4px 26px;font-size:15px}footer p{max-width:820px;margin:auto}
+</style>
+</head><body>
+<main><div class="in" id="app"></div></main>
+<svg class="sierra" viewBox="0 0 1200 190" preserveAspectRatio="none" aria-hidden="true"><path d="M0 110C150 20 260 60 380 90S640 0 800 50s260 20 400-10V190H0Z" fill="#8cc5b4"/><path d="M0 140c200-70 330-20 520 0s360-90 680-20v70H0Z" fill="#4c9a78"/><path d="M0 170c260-60 420 0 640-10s380-50 560-20v50H0Z" fill="#1f6b4a"/></svg>
+<footer><p id="aviso"></p><details><summary>Privacidad</summary><p id="det"></p></details></footer>
+<script>
+{
+// Dirección de la planilla receptora. Vacía = versión de prueba, no guarda nada.
+const DESTINO='';
+const WA='5493548412365', WA_TXT='+54 9 3548 41-2365';
+// [área, pregunta, [resuelto, a medias, pendiente], primer paso]
+const R={
+agencia:['Agencia de viajes',[
+['Cotizaciones','¿Cómo armás un presupuesto?',['Con un modelo que completo rápido','Copio uno viejo y lo corrijo','Cada uno desde cero'],'Tomá tus tres últimas cotizaciones y armá un solo modelo con lo que se repite.'],
+['Seguimiento','Mandaste un presupuesto y no te contestan. ¿Qué pasa?',['Tengo fecha para volver a escribir','Escribo si me acuerdo','Espero a que vuelvan'],'Anotá los presupuestos sin respuesta del último mes y escribiles hoy a los cinco más recientes.'],
+['Documentación','¿Cómo controlás pasaportes, visas y permisos de menores?',['Con una lista para cada viaje','De memoria y con experiencia','Cuando el pasajero pregunta'],'Escribí una lista de control única y usala en el próximo viaje que vendas.'],
+['Reclamos y calidad','¿Qué hacés cuando un pasajero reclama?',['Hay un procedimiento y queda registrado','Lo resolvemos, pero no queda escrito','Depende de quién atienda'],'Registrá los últimos tres reclamos: qué pasó, quién respondió y cómo terminó.'],
+['Clientes que vuelven','¿Tenés ordenados los datos de quienes ya viajaron?',['Sí, y los uso para vender','Están, pero dispersos','No los tengo juntos'],'Juntá en una planilla a los pasajeros del último año: nombre, teléfono y destino.']]],
+alojamiento:['Alojamiento',[
+['Reservas','¿Dónde llevás las reservas?',['En un sistema o calendario único','En más de un lugar','En papel o en la cabeza'],'Pasá todas las reservas a un solo calendario y dejá de anotar en otro lado.'],
+['Venta directa','¿De dónde viene la mayoría de tus huéspedes?',['Mitad o más reserva directo','Algunos directo, la mayoría por plataformas','Casi todos por plataformas'],'Prepará un mensaje con un beneficio por reservar directo y mandáselo a quienes ya se alojaron.'],
+['Consultas','¿Cuánto tardás en responder una consulta?',['Menos de una hora','En el día','Se me pasan algunas'],'Escribí respuestas listas para tus cinco preguntas más repetidas.'],
+['Temporada baja','¿Qué hacés cuando baja la ocupación?',['Tengo propuestas armadas','Bajo el precio','Espero a la temporada'],'Elegí un fin de semana flojo y armá una propuesta con un prestador de la zona.'],
+['Opiniones y calidad','¿Qué hacés con las opiniones de los huéspedes?',['Las respondo y corrijo cosas','Las leo','No las sigo'],'Leé las últimas diez opiniones y anotá la queja que más se repite.']]],
+gastronomia:['Gastronomía',[
+['Costos','¿Sabés cuánto te deja cada plato?',['Sí, lo actualizo seguido','Tengo una idea','No lo calculé'],'Calculá el costo real de tus tres platos más vendidos.'],
+['Reservas','¿Cómo manejás reservas y grupos?',['Con un registro y confirmación','Las anoto donde puedo','No tomo o se pierden'],'Usá un solo registro y confirmá cada grupo el día anterior.'],
+['Llegada al turista','¿Cómo se entera de vos alguien que está de paso?',['Mapas, hoteles y agencias me recomiendan','Por redes','Si pasa por la puerta'],'Revisá que tu ficha en mapas tenga horario, fotos y teléfono correctos.'],
+['Identidad local','¿Tu carta cuenta algo del lugar?',['Sí, y se nota','Algún plato','Todavía no'],'Elegí un plato con producto local y contá de dónde viene.'],
+['Equipo y atención','¿Cómo aprende el trabajo alguien que recién entra?',['Hay una guía y lo acompañan','Mira a los demás','Se arregla como puede'],'Escribí en una hoja los diez pasos de una buena atención en tu local.']]],
+guia:['Guía o coordinación',[
+['Continuidad','¿Cómo te llega el trabajo?',['Tengo agenda con anticipación','Va y viene','Dependo de que me llamen'],'Hacé una lista de diez agencias y alojamientos y presentate a dos esta semana.'],
+['Tarifas','¿Cómo ponés tu precio?',['Con una tarifa calculada','Según lo que cobra otro','Me lo ponen'],'Sumá horas reales, traslados y preparación de tu última salida y calculá cuánto ganaste por hora.'],
+['Producto propio','¿Tenés recorridos tuyos para vender?',['Sí, escritos y con precio','Los tengo en la cabeza','Solo hago los de otros'],'Escribí un recorrido en una hoja: duración, qué incluye, para quién y precio.'],
+['Respaldo','¿Cómo están tu credencial, matrícula y seguro?',['Al día y a mano','Me falta algo','No sé qué me corresponde'],'Juntá tus papeles en una carpeta y marcá cuáles vencen o faltan.'],
+['Visibilidad','Si alguien te busca, ¿qué encuentra?',['Un perfil claro con contacto','Redes personales mezcladas','Nada'],'Escribí una presentación de cuatro líneas con foto, idiomas, zona y contacto.']]],
+alternativo:['Turismo alternativo y aventura',[
+['Seguridad','¿Tenés un plan escrito para emergencias?',['Sí, y el equipo lo conoce','Está, pero no se practica','No está escrito'],'Escribí a quién se llama, quién decide y por dónde se evacúa en tu salida más frecuente.'],
+['Habilitación y seguros','¿Cómo están habilitación y seguros?',['Al día','Algo en trámite','No sé qué me falta'],'Pedí por escrito a la autoridad de tu zona la lista de requisitos para tu actividad.'],
+['Reservas','¿Cómo confirmás una salida?',['Con seña y condiciones claras','De palabra','El que viene, viene'],'Escribí tus condiciones de reserva, clima y cancelación en un solo mensaje.'],
+['Venta con otros','¿Quién más vende tu actividad?',['Agencias y alojamientos, con comisión','Alguno me recomienda','Solo yo'],'Prepará una ficha con precio, comisión, duración y cupo para mandar a agencias.'],
+['Clima y baja temporada','¿Qué pasa si llueve o no hay turistas?',['Tengo una alternativa','Reprogramo','Pierdo el día'],'Definí una propuesta corta que funcione con mal tiempo.']]],
+transporte:['Transporte turístico',[
+['Ocupación','¿Cuántos viajes hacés con la vuelta vacía?',['Casi ninguno','Algunos','Muchos'],'Anotá los tramos vacíos del mes y ofrecelos a dos agencias.'],
+['Costos','¿Sabés cuánto te cuesta cada kilómetro?',['Sí, actualizado','Más o menos','No'],'Sumá combustible, mantenimiento, seguro y chofer de un mes y dividilo por los kilómetros.'],
+['Papeles y vencimientos','¿Cómo seguís los vencimientos de las unidades?',['Con avisos antes de la fecha','Los reviso cada tanto','Me entero cuando vencen'],'Cargá todos los vencimientos en un calendario con aviso 30 días antes.'],
+['Coordinación','¿Cómo recibe el chofer los datos del servicio?',['Una hoja completa por servicio','Por mensajes sueltos','Por teléfono en el momento'],'Armá una hoja de servicio modelo: horario, lugar, pasajeros y contacto.'],
+['Clientes','¿De cuántos clientes depende tu trabajo?',['De varios','De dos o tres','De uno'],'Elegí tres agencias con las que no trabajes y mandales tu ficha de unidades.']]],
+emprendimiento:['Emprendimiento turístico',[
+['Propuesta','¿Podés explicar en una frase qué ofrecés y a quién?',['Sí, y me entienden','Me cuesta resumirlo','Todavía lo estoy definiendo'],'Completá: ayudo a (quién) a (qué) con (cómo). Probala con tres personas.'],
+['Precio','¿Tu precio incluye tu tiempo?',['Sí','No estoy segura/o','No'],'Sumá materiales, horas y gastos de una venta y comparalo con lo que cobraste.'],
+['Clientes','¿De dónde vienen tus ventas?',['De varios canales','Sobre todo de conocidos','Todavía no vendo'],'Preguntales a tus últimos cinco clientes cómo llegaron a vos.'],
+['Formalización','¿Cómo está la parte legal e impositiva?',['En regla','A medias','No empecé'],'Anotá tus dudas y pedí una primera consulta con un contador.'],
+['Orden','¿Registrás ventas y gastos?',['Sí, todos','A veces','No'],'Anotá durante siete días cada venta y cada gasto en una planilla.']]],
+profesional:['Profesional o estudiante de turismo',[
+['Rumbo','¿Tenés claro en qué área querés trabajar?',['Sí','Dudo entre algunas','Todavía no'],'Elegí dos áreas y hablá con una persona que trabaje en cada una.'],
+['Presentación','¿Cómo están tu CV y tu perfil?',['Actualizados','Viejos','No tengo'],'Actualizá tu perfil con formación, experiencia y dos trabajos concretos.'],
+['Contactos','¿Conocés gente del sector fuera de tu círculo?',['Sí, participo en espacios','Alguna','Casi nadie'],'Sumate a un encuentro o grupo profesional este mes.'],
+['Práctica','¿Tenés experiencia para mostrar?',['Sí, con ejemplos','Poca','Ninguna todavía'],'Armá un proyecto propio corto, como un recorrido o un itinerario, y usalo de muestra.'],
+['Herramientas','¿Usás herramientas digitales o IA en tu trabajo?',['Todos los días','Probé algunas','No'],'Elegí una tarea que repetís y resolvela con una sola herramienta esta semana.']]],
+publico:['Municipio u organismo público',[
+['Trámites y procesos','¿Los trámites internos están escritos paso a paso?',['Sí, y se revisan','Algunos','Depende de quién los haga'],'Elijan el trámite con más demoras y escríbanlo paso a paso.'],
+['Calidad de atención','¿Cómo saben si el vecino quedó conforme?',['Lo medimos y corregimos','Por reclamos','No lo sabemos'],'Hagan dos preguntas al terminar cada trámite durante una semana.'],
+['Inteligencia artificial','¿El equipo usa herramientas de IA?',['Sí, con criterios acordados','Cada uno por su cuenta','Todavía no'],'Elijan una tarea repetida sin datos personales y pruébenla con una herramienta.'],
+['Datos','¿Con qué información deciden?',['Relevamos y la usamos','Hay datos sueltos','Por experiencia'],'Elijan tres datos para medir todos los meses y quién los carga.'],
+['Seguimiento de proyectos','¿Cómo siguen los proyectos aprobados?',['Con responsable, fecha y avances','En las reuniones','Se pierden de vista'],'Hagan una lista única de proyectos con responsable y próxima fecha.']]],
+munitur:['Área de turismo municipal',[
+['Datos','¿Con qué información deciden?',['Relevamos y la usamos','Hay datos sueltos','Por experiencia'],'Elijan tres datos para medir todos los meses y quién los carga.'],
+['Plan','¿Hay un plan turístico vigente?',['Sí, con responsables','Existe, pero no se usa','No'],'Escriban tres objetivos para el año, cada uno con responsable y fecha.'],
+['Prestadores','¿Tienen actualizado el registro de prestadores?',['Sí','Está incompleto','No hay'],'Actualicen primero un rubro completo y fijen cada cuánto se revisa.'],
+['Capacitación','¿Capacitan al sector?',['Con un programa anual','Con charlas aisladas','Todavía no'],'Pregunten a veinte prestadores qué necesitan aprender antes de definir temas.'],
+['Producto','¿Qué ofrece el destino fuera de temporada?',['Propuestas durante todo el año','Algún evento','Poco o nada'],'Reúnan a cinco prestadores para armar una propuesta de fin de semana.']]],
+asociacion:['Asociación o cámara',[
+['Socios','¿Cómo está el padrón de socios?',['Actualizado y en un solo lugar','Hay más de una versión','Desactualizado'],'Definan un solo padrón y quién lo actualiza.'],
+['Cuotas','¿Cómo siguen las cuotas?',['Con registro y recordatorios','Se reclama cada tanto','Sin seguimiento'],'Listen las cuotas atrasadas y manden un único recordatorio con forma de pago.'],
+['Servicios al socio','¿Qué recibe un socio por pertenecer?',['Beneficios claros y en uso','Hay algunos, poco conocidos','Cuesta explicarlo'],'Pregunten a diez socios qué usan y qué les falta.'],
+['Gestión interna','¿Dónde están actas, trámites y pendientes?',['Ordenados y accesibles para la comisión','Repartidos entre varias personas','Los tiene una sola persona'],'Hagan una lista de trámites y vencimientos con un responsable para cada uno.'],
+['Inteligencia artificial','¿El equipo usa herramientas de IA?',['Sí, con criterios acordados','Cada uno por su cuenta','Todavía no'],'Prueben usar IA para redactar un acta o un comunicado, sin cargar datos de socios.']]],
+colegio:['Colegio o instituto',[
+['Viajes y salidas','¿Cómo organizan las salidas educativas?',['Con procedimiento y lista de control','Cada docente a su manera','Se resuelve sobre la marcha'],'Reúnan en una sola lista permisos, seguros, transporte y contactos de una salida.'],
+['Vínculo con el sector','¿Tienen convenios para prácticas o visitas?',['Sí, activos','Contactos informales','No'],'Elijan tres empresas o entidades y propongan una actividad para el próximo ciclo.'],
+['Procesos y calidad','¿Los procesos de la institución están escritos?',['Sí, y se revisan','Algunos','Depende de cada persona'],'Elijan el proceso que más dudas genera y escríbanlo paso a paso.'],
+['Herramientas digitales e IA','¿El equipo docente tiene criterios para usar IA?',['Sí, acordados','Cada uno decide','No se habló'],'Acuerden en una reunión qué usos se aceptan y cuáles no.'],
+['Gestión administrativa','¿Cómo manejan inscripciones, pagos y consultas?',['En un sistema ordenado','Entre planillas y mensajes','A mano'],'Anoten durante una semana las consultas que más se repiten.']]],
+cooperativa:['Cooperativa u otra entidad',[
+['Inteligencia artificial','¿El equipo usa herramientas de IA?',['Sí, con criterios acordados','Cada uno por su cuenta','Todavía no'],'Elijan una tarea repetida sin datos personales y pruébenla con una herramienta.'],
+['Beneficios para asociados','¿Qué beneficios usan realmente sus asociados?',['Los conocemos y los medimos','Hay beneficios, poco difundidos','No lo sabemos'],'Pregunten a un grupo de asociados qué usan y qué les falta.'],
+['Procesos y calidad','¿Los procesos están escritos?',['Sí, y se revisan','Algunos','No'],'Elijan el proceso con más reclamos y escríbanlo paso a paso.'],
+['Seguimiento de proyectos','¿Cómo siguen los proyectos aprobados?',['Con responsable, fecha y avances','En las reuniones','Se pierden de vista'],'Hagan una lista única de proyectos con responsable y próxima fecha.'],
+['Comunicación','¿La comunidad conoce lo que hacen?',['Sí, comunicamos con un plan','Publicamos cada tanto','Poco'],'Elijan tres acciones del año y cuéntenlas con un resultado concreto.']]],
+negocio:['Empresa o comercio de otro rubro',[
+['Clientes','¿Cómo llegan tus clientes?',['Por canales que funcionan','Sobre todo por recomendación','Me cuesta conseguirlos'],'Anotá tus últimas diez ventas y de dónde salió cada una.'],
+['Seguimiento','¿Qué hacés con quien consultó y no compró?',['Le vuelvo a escribir con fecha','Si me acuerdo','Nada'],'Escribiles hoy a tus últimas cinco consultas sin cerrar.'],
+['Procesos','Si faltás una semana, ¿el negocio sigue igual?',['Sí, todo está organizado','Con algunos problemas','No'],'Escribí paso a paso una tarea que hoy solo sabés hacer vos.'],
+['Calidad','¿Qué hacés con los reclamos?',['Los registro y corrijo la causa','Los resuelvo en el momento','No los sigo'],'Anotá los últimos tres reclamos y qué tuvieron en común.'],
+['Inteligencia artificial','¿Usás IA en tu trabajo diario?',['Sí, en tareas concretas','Probé algunas cosas','Todavía no'],'Elegí una tarea que repetís todas las semanas y probá resolverla con IA.']]],
+independiente:['Otra profesión u oficio',[
+['Clientes','¿Cómo te llega el trabajo?',['Tengo agenda con anticipación','Va y viene','Dependo de que me llamen'],'Escribile a cinco clientes anteriores y contales en qué estás trabajando.'],
+['Precio','¿Cómo ponés tu precio?',['Con un cálculo propio','Según lo que cobra otro','Me lo ponen'],'Sumá horas y gastos de tu último trabajo y calculá cuánto ganaste por hora.'],
+['Organización','¿Dónde llevás clientes y pendientes?',['En un lugar ordenado','Repartidos','En mi cabeza'],'Elegí un solo lugar y pasá hoy todos los pendientes.'],
+['Visibilidad','Si alguien te busca, ¿qué encuentra?',['Un perfil claro con contacto','Redes personales mezcladas','Nada'],'Escribí una presentación de cuatro líneas con foto, servicio, zona y contacto.'],
+['Inteligencia artificial','¿Usás IA en tu trabajo?',['Todos los días','Probé algunas cosas','Todavía no'],'Elegí una tarea que repetís y probá resolverla con IA esta semana.']]],
+otra:['Otra área del turismo',[
+['Clientes','¿Cómo conseguís trabajo o clientes?',['Tengo canales que funcionan','Va y viene','Me cuesta'],'Anotá tus últimas cinco ventas y de dónde salió cada una.'],
+['Seguimiento','¿Qué hacés con quien consultó y no compró?',['Le vuelvo a escribir con fecha','Si me acuerdo','Nada'],'Escribiles hoy a tus últimas cinco consultas sin cerrar.'],
+['Costos y precios','¿Sabés cuánto ganás con cada servicio?',['Sí','Más o menos','No'],'Calculá ingresos, gastos y horas de tu último servicio.'],
+['Organización','¿Dónde está la información de tu trabajo?',['En un lugar ordenado','Repartida','En mi cabeza'],'Elegí un solo lugar y pasá primero clientes y pendientes.'],
+['Alianzas','¿Trabajás con otros del sector?',['Sí, con acuerdos claros','A veces','Casi nunca'],'Proponele algo concreto a un prestador que atienda a tu mismo público.']]]};
+const G={
+instituciones:['Una institución','Municipio, asociación, colegio, cooperativa','¿Qué tipo de institución es?',['publico','asociacion','colegio','cooperativa','munitur']],
+empresas:['Una empresa o emprendimiento','De turismo o de cualquier otro rubro','¿A qué se dedica?',['negocio','agencia','alojamiento','gastronomia','alternativo','transporte','emprendimiento','otra']],
+profesionales:['Trabajo por mi cuenta o estudio','Profesionales, oficios, guías, estudiantes','¿Cuál es tu actividad?',['independiente','guia','profesional']]};
+const grupoDe=k=>Object.keys(G).find(g=>G[g][3].includes(k))||'';
+const INST=G.instituciones[3],esI=()=>INST.includes(s.r);
+const HH=['Menos de 2','Entre 2 y 5','Entre 5 y 10','Más de 10'],HA=['Lo decide una persona','Lo aprueba una comisión o consejo','Requiere un proceso de compra','No lo sé'];
+const hs=()=>esI()?HA:HH;
+const cartel=ks=>`<nav class="cartel" aria-label="Opciones">${ks.map(k=>`<button data-r="${k}">${R[k][0]}</button>`).join('')}</nav>`;
+const PRUEBA=!DESTINO;
+const nid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,8);
+let id=nid(),sec=0;
+const paso=()=>s.n<5?'Quedó en la pregunta '+(s.n+1)+': '+R[s.r][1][s.n][0]:['Quedó en la pregunta 6','Quedó al elegir la prioridad','Quedó antes de dejar sus datos','Vio el resultado'][s.n-5];
+function registrar(estado){if(PRUEBA||!s.r)return;const Q=R[s.r][1],fin=s.n===8;
+ const d={id,sec:++sec,estado:estado||paso(),area:R[s.r][0],institucion_si_no:esI()?'Sí':'No',respuestas:Q.map((q,i)=>s.a[i]===undefined?'':q[0]+': '+q[2][s.a[i]]),aprobacion_u_horas:s.h,prioridad:s.p<0?(fin?'Todo resuelto':''):Q[s.p][0]};
+ if(estado)Object.assign(d,{nombre:s.nom,entidad:s.ent,localidad:s.loc,necesita:s.txt});
+ fetch(DESTINO,{method:'POST',mode:'no-cors',keepalive:true,headers:{'Content-Type':'text/plain'},body:JSON.stringify(d)}).catch(()=>{})}
+const $=id=>document.getElementById(id),app=$('app');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+$('aviso').textContent=(PRUEBA?'Versión de prueba. ':'')+'Tu avance queda guardado: si salís, podés retomar desde donde dejaste en este mismo dispositivo.';
+$('det').textContent='Las opciones que elegís se '+(PRUEBA?'registrarán':'registran')+' sin tu nombre, para conocer las necesidades más frecuentes. Tus datos personales se envían solo si tocás “Enviar por WhatsApp”. Responsable: María José Loureiro. Para consultas o para pedir que se borren tus datos: '+WA_TXT+'.';
+let s={r:'',n:0,a:[],h:'',p:-1,nom:'',ent:'',loc:'',txt:'',g:''};
+const est=['Resuelto','A medias','Pendiente'];
+const flojas=()=>{const m=s.a.map((v,i)=>[v,i]).filter(x=>x[0]>0);return m.sort((x,y)=>y[0]-x[0]||x[1]-y[1]).map(x=>x[1])};
+const ops=(l,sel)=>`<div class="ops">${l.map((t,i)=>`<button data-o="${i}" aria-pressed="${i===sel}">${t}</button>`).join('')}</div>`;
+const hoja=(t,c,n)=>`<section class="hoja"><div class="barra" role="progressbar" aria-label="Avance" aria-valuemin="0" aria-valuemax="8" aria-valuenow="${n}"><i style="width:${n/8*100}%"></i></div><p>${R[s.r][0]}</p><h2 tabindex="-1">${t}</h2>${c}<div class="pie"><button class="sec" data-v>Volver</button></div></section>`;
+const CL='por-donde-empezar';
+const leer=()=>{try{const d=JSON.parse(localStorage.getItem(CL));return d&&Object.hasOwn(R,d.r)&&Date.now()-d.t<2592e6?d:null}catch{return null}};
+const recordar=()=>{if(!s.r)return;try{localStorage.setItem(CL,JSON.stringify({id,sec,t:Date.now(),r:s.r,n:Math.min(s.n,7),a:s.a,h:s.h,p:s.p}))}catch{}};
+const olvidar=()=>{try{localStorage.removeItem(CL)}catch{}};
+const retomar=()=>{const d=leer();return d?`<div class="paso"><b>Tenés un diagnóstico sin terminar</b><p>${R[d.r][0]}. Podés seguir desde donde dejaste.</p><div class="pie"><button class="pri" id="seg">Seguir</button><button class="sec" id="olv">Descartar</button></div></div>`:''};
+function draw(foco){
+ recordar();
+ if(!s.r&&s.g)app.innerHTML=`<h1 tabindex="-1">${G[s.g][2]}</h1><button class="sec" data-v>Volver</button>${cartel(G[s.g][3])}`;
+ else if(!s.r)app.innerHTML=`<h1 tabindex="-1">¿Por dónde conviene empezar?</h1><p>Unas pocas preguntas para encontrar qué resolver primero y llevarte un primer paso concreto. ¿Para quién es?</p>${retomar()}<nav class="grupo" aria-label="Para quién es">${Object.entries(G).map(([k,v])=>`<button data-g="${k}">${v[0]}<small>${v[1]}</small></button>`).join('')}</nav>`;
+ else{const Q=R[s.r][1];
+ if(s.n<5)app.innerHTML=hoja(Q[s.n][1],ops(Q[s.n][2],s.a[s.n]??-1),s.n+1);
+ else if(s.n===5)app.innerHTML=hoja(esI()?'¿Cómo se aprueba una contratación o un convenio?':'¿Cuántas horas por semana se te van en tareas repetidas?',ops(hs(),hs().indexOf(s.h)),6);
+ else if(s.n===6){const f=flojas();app.innerHTML=hoja('De lo que apareció, '+(esI()?'¿qué debería resolverse primero?':'¿qué te sacarías de encima primero?'),ops(f.map(i=>Q[i][0]),f.indexOf(s.p)),7)}
+ else if(s.n===7)app.innerHTML=hoja('Último paso antes de tu resultado',`<form id="f"><label for="nom">Tu nombre</label><input id="nom" required maxlength="60" autocomplete="given-name" value="${esc(s.nom)}">${esI()?`<label for="ent">Institución y tu cargo</label><input id="ent" required maxlength="120" value="${esc(s.ent)}">`:''}<label for="loc">Localidad</label><input id="loc" maxlength="60" value="${esc(s.loc)}"><label for="txt">${esI()?'¿Qué necesita hoy la institución?':'¿Qué te gustaría que alguien te resolviera?'} (opcional)</label><textarea id="txt" rows="3" maxlength="400">${esc(s.txt)}</textarea><button class="pri">Ver mi resultado</button></form>`,8);
+ else{const ok=s.p<0,q=Q[s.p],m=msg();
+ app.innerHTML=`<section class="hoja"><p>${esc(s.nom)}, este es tu resultado</p><h2 tabindex="-1">${ok?(esI()?'Tienen resuelto lo básico':'Tenés resuelto lo básico de tu área'):(esI()?'Empiecen por: ':'Empezá por: ')+q[0].toLowerCase()}</h2><div class="paso"><b>${ok?'Próximo paso':'Primer paso esta semana'}</b><p>${ok?(esI()?'Elijan lo que mejor les funciona y déjenlo por escrito para la próxima gestión.':'Elegí lo que mejor te funciona, dejalo por escrito y enseñáselo a otra persona.'):q[3]}</p></div>${Q.map((x,i)=>`<div class="fila"><b>${x[0]}</b><span><i style="width:${[100,50,8][s.a[i]]}%"></i></span><small>${est[s.a[i]]}</small></div>`).join('')}<p style="margin-top:26px">Si querés que lo veamos con más detalle, enviá este resumen y seguimos por WhatsApp.</p><p class="nota">Al tocar “Enviar por WhatsApp” aceptás que Majo Loureiro reciba tus datos y respuestas para contactarte.</p><div class="pie"><a class="wa" target="_blank" rel="noopener" href="https://wa.me/${WA}?text=${encodeURIComponent(m)}">Enviar por WhatsApp</a><button class="sec" id="cop">Copiar resumen</button><button class="sec" data-v>Volver</button><button class="sec" id="re">Empezar de nuevo</button></div><p class="nota" id="av" role="status">También podés escribir al ${WA_TXT}.</p><details><summary>Ver lo que se envía</summary><pre>${esc(m)}</pre></details><div class="quien"><p>Este diagnóstico lo hizo</p><p class="firma">Majo Loureiro</p></div></section>`}}
+ if(foco){const h=app.querySelector('h1,h2');h.focus({preventScroll:true});scrollTo(0,0)}
+}
+function msg(){const Q=R[s.r][1];return ['Hola Majo, hice el diagnóstico.','Nombre: '+s.nom,esI()&&'Institución y cargo: '+s.ent,s.loc&&'Localidad: '+s.loc,'Área: '+R[s.r][0],'Prioridad: '+(s.p<0?'todo resuelto':Q[s.p][0]),esI()?'Aprobación: '+s.h.toLowerCase():'Horas en tareas repetidas: '+s.h.toLowerCase()+' por semana',...Q.map((x,i)=>'- '+x[0]+': '+est[s.a[i]].toLowerCase()),s.txt&&'Necesito: '+s.txt].filter(Boolean).join('\n')}
+const guardar=()=>{if($('nom')){s.nom=$('nom').value.trim();s.loc=$('loc').value.trim();if($('ent'))s.ent=$('ent').value.trim();s.txt=$('txt').value.trim()}};
+const nuevo=r=>{s={...s,r,n:0,a:[],h:'',p:-1}};
+app.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+ if(b.id==='seg'){const d=leer();if(d){id=d.id;sec=d.sec;s={...s,r:d.r,n:d.n,a:d.a,h:d.h,p:d.p,g:grupoDe(d.r)}}draw(1);return}
+ if(b.id==='olv'){olvidar();draw(1);return}
+ if('g' in b.dataset)s.g=b.dataset.g;
+ else if(b.dataset.r){id=nid();sec=0;nuevo(b.dataset.r)}
+ else if(b.dataset.o){const i=+b.dataset.o;
+  if(s.n<5){if(s.a[s.n]!==i)s.p=-1;s.a[s.n]=i;s.n++}
+  else if(s.n===5){s.h=hs()[i];s.n=flojas().length?6:7}
+  else{s.p=flojas()[i];s.n=7}}
+ else if('v' in b.dataset){guardar();if(!s.r)s.g='';else if(!s.n){s.g=grupoDe(s.r);s.r=''}else s.n-=(s.n===7&&!flojas().length)?2:1}
+ else if(b.id==='re'){olvidar();nuevo('');s.g=''}
+ else if(b.id==='cop'){navigator.clipboard.writeText(msg()).then(()=>$('av').textContent='Resumen copiado.',()=>{app.querySelector('details').open=true;$('av').textContent='No se pudo copiar. Abajo está el texto para seleccionarlo.'});return}
+ else return;
+ if(!('v' in b.dataset))registrar();
+ draw(1)});
+app.addEventListener('click',e=>{if(e.target.closest('.wa')){registrar('Tocó Enviar por WhatsApp');olvidar()}});
+app.addEventListener('submit',e=>{e.preventDefault();guardar();if(!s.nom){$('nom').focus();return}if(esI()&&!s.ent){$('ent').focus();return}s.n=8;registrar();draw(1)});
+const ruta=()=>{const k=location.hash.slice(1);if(Object.hasOwn(G,k)){nuevo('');s.g=k;draw();return}if(Object.hasOwn(R,k)&&leer()?.r!==k){id=nid();sec=0;nuevo(k);registrar();draw()}};
+addEventListener('hashchange',ruta);
+
+draw();ruta();
+
+}
+</script>
+</body></html>
