@@ -68,6 +68,7 @@ summary{cursor:pointer;padding:10px 0}
 .firma svg{display:block;width:min(270px,80%);height:auto;margin-top:10px;color:var(--carbon)}
 footer{background:var(--carbon);color:var(--crema);padding:20px var(--gd) 22px var(--gx);font-size:15px}footer p{margin:0;max-width:75ch}
 footer :focus-visible{outline-color:#fff}
+@media(min-width:761px) and (max-height:900px){.tapa:not(.corta){padding-block:28px 34px}.tapa:not(.corta) h1{font-size:min(7.4vw,10.5vh)}.tapa .lema{margin-bottom:4vh}.tapa:not(.corta) p{font-size:18px;margin-top:14px;max-width:31em}.grupo button{padding-block:24px;gap:10px}.tapa.corta{padding-block:26px 34px}.tapa.corta h1{font-size:min(6vw,11vh)}}
 @media(max-width:760px){.tapa>svg{right:-14px;top:64px;height:235px}.tapa .lema{margin-bottom:205px}.tapa.corta .lema{margin-bottom:0}.grupo,.hoja{grid-template-columns:minmax(0,1fr)}.hoja{grid-template-rows:auto 1fr}.grupo button{padding-inline:var(--gx) var(--gd);gap:8px;padding-block:22px}.cartel button{flex-basis:100%;min-height:68px;padding-block:14px}.fila{grid-template-columns:minmax(0,1fr) 5.4em}.fila b{grid-column:1/-1}}
 </style>
 </head><body>
@@ -214,7 +215,7 @@ const retomar=()=>{const d=leer();return d?`<div class="paso"><b>Tenés un diagn
 function draw(foco){
  recordar();
  if(!s.r&&s.g)app.innerHTML=`<div class="tapa corta"><div><button class="sec" data-v>Volver</button><h1 tabindex="-1">${G[s.g][2]}</h1></div></div>${cartel(G[s.g][3])}`;
- else if(!s.r)app.innerHTML=`<div class="tapa">${LUZ}<div>${LEMA}<h1 tabindex="-1">¿Por dónde conviene empezar?</h1><p>Unas pocas preguntas para encontrar qué resolver primero y llevarte un primer paso concreto. ¿Para quién es?</p>${retomar()}</div></div><nav class="grupo" aria-label="Para quién es">${Object.entries(G).map(([k,v])=>`<button data-g="${k}">${v[0]}<small>${v[1]}</small></button>`).join('')}</nav>`;
+ else if(!s.r)app.innerHTML=`<div class="tapa">${LUZ}<div>${LEMA}<h1 tabindex="-1">¿Por dónde conviene empezar?</h1><p>Unas pocas preguntas para encontrar qué resolver primero y llevarte un primer paso concreto. ¿Para&nbsp;quién&nbsp;es?</p>${retomar()}</div></div><nav class="grupo" aria-label="Para quién es">${Object.entries(G).map(([k,v])=>`<button data-g="${k}">${v[0]}<small>${v[1]}</small></button>`).join('')}</nav>`;
  else{const Q=R[s.r][1];
  if(s.n<5)app.innerHTML=hoja(Q[s.n][1],ops(Q[s.n][2],s.a[s.n]??-1),s.n+1);
  else if(s.n===5)app.innerHTML=hoja(esI()?'¿Cómo se aprueba una contratación o un convenio?':'¿Cuántas horas por semana se te van en tareas repetidas?',ops(hs(),hs().indexOf(s.h)),6);
